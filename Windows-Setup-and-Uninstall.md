@@ -1,6 +1,3 @@
-# Table of Contents
-
-
 
 
 I created this just in case anyone needs reference on how to install/uninstall BioRPC [or programs in general] in Windows. Most people should know how to do these things, but just in case.
