@@ -39,7 +39,7 @@ Step 5. Simply press OK when a window asking you if you want to uninstall BioRPC
 Step 1. Press the Windows and R keys at the same time. In the window that pops up, type in "control". Then, press enter.
 
 
-![](https://raw.githubusercontent.com/BeanedTaco/BioRPC/master/resources/uninstall_win78_s1.png)
+![](https://i.imgur.com/Ilza75f.png)
 
 Step 2. In the Control Panel, under the Programs [& Features] section, click "Uninstall a program".
 
